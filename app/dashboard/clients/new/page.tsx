@@ -1,0 +1,22 @@
+import { ClientForm } from "@/components/client-form"
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
+
+export default function NewClientPage() {
+  return (
+    <div className="max-w-2xl mx-auto space-y-6">
+      <div>
+        <h1 className="text-3xl font-bold tracking-tight">Add New Client</h1>
+        <p className="text-muted-foreground">Create a new client record</p>
+      </div>
+
+      <Card>
+        <CardHeader>
+          <CardTitle>Client Information</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <ClientForm />
+        </CardContent>
+      </Card>
+    </div>
+  )
+}

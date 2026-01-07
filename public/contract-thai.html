@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สัญญาจ้างพัฒนาระบบบริหารจัดการธุรกิจก่อสร้าง</title>
+    <style>
+        @media print {
+            body { margin: 0; padding: 20px; }
+            .no-print { display: none; }
+        }
+        body {
+            font-family: 'Sarabun', 'Tahoma', Arial, sans-serif;
+            line-height: 1.8;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            color: #333;
+        }
+        h1 { text-align: center; font-size: 24px; margin-bottom: 30px; }
+        h2 { font-size: 18px; margin-top: 25px; margin-bottom: 15px; border-bottom: 2px solid #333; padding-bottom: 5px; }
+        h3 { font-size: 16px; margin-top: 20px; margin-bottom: 10px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table, th, td { border: 1px solid #666; }
+        th, td { padding: 10px; text-align: left; }
+        th { background-color: #f5f5f5; font-weight: bold; }
+        .total-row { background-color: #e8f4f8; font-weight: bold; }
+        .signature-section { margin-top: 50px; display: flex; justify-content: space-between; }
+        .signature-box { width: 45%; text-align: center; }
+        .signature-line { border-top: 1px solid #333; margin-top: 60px; padding-top: 5px; }
+        .highlight { background-color: #fff9e6; padding: 15px; border-left: 4px solid #ffc107; margin: 20px 0; }
+        .payment-box { background-color: #e8f5e9; padding: 15px; border: 1px solid #4caf50; margin: 20px 0; }
+        .warranty-box { background-color: #e3f2fd; padding: 15px; border: 1px solid #2196f3; margin: 20px 0; }
+        ul { margin: 10px 0; padding-left: 30px; }
+        li { margin: 8px 0; }
+        .text-right { text-align: right; }
+        .text-center { text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>สัญญาจ้างพัฒนาระบบบริหารจัดการธุรกิจก่อสร้าง</h1>
+    <p class="text-center" style="margin-bottom: 30px;">
+        <strong>Software Development Agreement for Construction Management System</strong>
+    </p>
+
+    <p>สัญญาฉบับนี้ทำขึ้น ณ วันที่ ______________ เดือน ______________ พ.ศ. ______________</p>
+    
+    <p>ระหว่าง <strong>_____________________________________</strong> (ผู้ว่าจ้าง / Client)</p>
+    <p>กับ <strong>_____________________________________</strong> (ผู้รับจ้าง / Developer)</p>
+
+    <h2>ข้อ 1: ขอบเขตของงาน (Scope of Work)</h2>
+    <p>ผู้รับจ้างตกลงพัฒนาระบบบริหารจัดการธุรกิจก่อสร้าง ประกอบด้วยส่วนต่างๆ ดังนี้:</p>
+    
+    <h3>1.1 เว็บไซต์สาธารณะ (Public Website)</h3>
+    <ul>
+        <li>หน้าแรก (Hero Section) พร้อมข้อความโดดเด่น</li>
+        <li>บริการของบริษัท (Services Section)</li>
+        <li>เกี่ยวกับบริษัท (About Section)</li>
+        <li>ผลงานที่ผ่านมา (Projects Portfolio)</li>
+        <li>แบบฟอร์มติดต่อ (Contact Form)</li>
+        <li>รองรับ 2 ภาษา (ไทย และ อังกฤษ) พร้อมปุ่มสลับภาษา</li>
+        <li>Responsive Design - ใช้งานได้บนทุกอุปกรณ์</li>
+    </ul>
+
+    <h3>1.2 ระบบแดชบอร์ด (Admin Dashboard)</h3>
+    <ul>
+        <li><strong>ระบบจัดการพนักงาน:</strong> เพิ่ม แก้ไข ลบ และค้นหาข้อมูลพนักงาน พร้อมบันทึกตำแหน่ง เชี่ยวชาญ และอัตราค่าจ้าง</li>
+        <li><strong>ระบบจัดการโครงการ:</strong> สร้างโครงการใหม่ กำหนดงบประมาณ ระยะเวลา มอบหมายผู้จัดการโครงการ และติดตามความคืบหน้า</li>
+        <li><strong>ระบบมอบหมายงาน:</strong> สร้างงาน กำหนดลำดับความสำคัญ มอบหมายพนักงาน ตั้งกำหนดเวลา และติดตามสถานะ</li>
+        <li><strong>ระบบจัดการลูกค้า:</strong> บันทึกข้อมูลลูกค้า ข้อมูลติดต่อ และบันทึกช่วยจำ</li>
+        <li><strong>ระบบจัดการ Leads:</strong> รับข้อมูลจากแบบฟอร์มติดต่อ ติดตามสถานะ แปลง Leads เป็นลูกค้า</li>
+        <li><strong>ระบบบันทึกเวลาทำงาน:</strong> บันทึกชั่วโมงการทำงานของพนักงานในแต่ละโครงการ</li>
+        <li><strong>ระบบจัดการอุปกรณ์:</strong> ติดตามอุปกรณ์ก่อสร้าง สถานะ และการบำรุงรักษา</li>
+        <li><strong>ระบบ Authentication:</strong> ระบบเข้าสู่ระบบปลอดภัย จัดการผู้ใช้งาน</li>
+    </ul>
+
+    <h2>ข้อ 2: รายละเอียดค่าใช้จ่ายและระยะเวลา</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>รายการ</th>
+                <th class="text-center">Man-Days</th>
+                <th class="text-right">ราคา (บาท)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1. เว็บไซต์สาธารณะ (Bilingual)</td>
+                <td class="text-center">5 วัน</td>
+                <td class="text-right">25,000</td>
+            </tr>
+            <tr>
+                <td>2. ระบบ Authentication & User Management</td>
+                <td class="text-center">3 วัน</td>
+                <td class="text-right">15,000</td>
+            </tr>
+            <tr>
+                <td>3. ระบบจัดการพนักงาน (Employee Management)</td>
+                <td class="text-center">4 วัน</td>
+                <td class="text-right">20,000</td>
+            </tr>
+            <tr>
+                <td>4. ระบบจัดการโครงการ (Project Management)</td>
+                <td class="text-center">5 วัน</td>
+                <td class="text-right">25,000</td>
+            </tr>
+            <tr>
+                <td>5. ระบบมอบหมายงาน (Task Assignment)</td>
+                <td class="text-center">4 วัน</td>
+                <td class="text-right">20,000</td>
+            </tr>
+            <tr>
+                <td>6. ระบบจัดการลูกค้าและ Leads</td>
+                <td class="text-center">4 วัน</td>
+                <td class="text-right">20,000</td>
+            </tr>
+            <tr>
+                <td>7. ระบบบันทึกเวลาทำงาน (Time Tracking)</td>
+                <td class="text-center">3 วัน</td>
+                <td class="text-right">15,000</td>
+            </tr>
+            <tr>
+                <td>8. ระบบจัดการอุปกรณ์ (Equipment Management)</td>
+                <td class="text-center">3 วัน</td>
+                <td class="text-right">15,000</td>
+            </tr>
+            <tr>
+                <td>9. Dashboard & Analytics</td>
+                <td class="text-center">4 วัน</td>
+                <td class="text-right">20,000</td>
+            </tr>
+            <tr>
+                <td>10. UI/UX Design & Responsive Layout</td>
+                <td class="text-center">5 วัน</td>
+                <td class="text-right">25,000</td>
+            </tr>
+            <tr>
+                <td>11. Testing & Bug Fixing</td>
+                <td class="text-center">5 วัน</td>
+                <td class="text-right">25,000</td>
+            </tr>
+            <tr>
+                <td>12. Documentation & Training</td>
+                <td class="text-center">3 วัน</td>
+                <td class="text-right">15,000</td>
+            </tr>
+            <tr class="total-row">
+                <td><strong>รวมทั้งหมด</strong></td>
+                <td class="text-center"><strong>48 วัน</strong></td>
+                <td class="text-right"><strong>240,000</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="highlight">
+        <p><strong>อัตราค่าบริการ:</strong> 5,000 บาท/วัน (Man-Day Rate)</p>
+        <p><strong>ระยะเวลาดำเนินการ:</strong> 48 วันทำการ (ประมาณ 10-12 สัปดาห์)</p>
+        <p><strong>การส่งมอบงาน:</strong> แบบเป็นระยะ (Milestone-based Delivery)</p>
+    </div>
+
+    <h2>ข้อ 3: เทคโนโลยีที่ใช้ (Technology Stack)</h2>
+    <ul>
+        <li>Next.js 16 (React Framework) - เฟรมเวิร์คสมัยใหม่สำหรับเว็บแอปพลิเคชัน</li>
+        <li>TypeScript - ภาษาโปรแกรมที่มีระบบ Type Safety</li>
+        <li>Tailwind CSS v4 & shadcn/ui - UI Framework สำหรับการออกแบบที่สวยงาม</li>
+        <li>Responsive Design - รองรับทุกขนาดหน้าจอ (Mobile, Tablet, Desktop)</li>
+        <li>Mock Data System - สามารถทดสอบได้ทันทีโดยไม่ต้องติดตั้งฐานข้อมูล</li>
+        <li>Optional: Database Integration (Supabase, Neon, หรืออื่นๆ ตามความต้องการ)</li>
+    </ul>
+
+    <h2>ข้อ 4: เงื่อนไขการชำระเงิน (Payment Terms)</h2>
+    
+    <div class="payment-box">
+        <p><strong>ราคารวมทั้งสิ้น: 240,000 บาท (สองแสนสี่หมื่นบาทถ้วน)</strong></p>
+        <p>แบ่งชำระเป็น 3 งวด ดังนี้:</p>
+        <ul>
+            <li><strong>งวดที่ 1 (30%):</strong> 72,000 บาท<br>
+                ชำระเมื่อลงนามในสัญญาและเริ่มพัฒนาระบบ</li>
+            <li><strong>งวดที่ 2 (40%):</strong> 96,000 บาท<br>
+                ชำระเมื่อส่งมอบงาน 50% (Milestone 1-6 เสร็จสมบูรณ์)</li>
+            <li><strong>งวดที่ 3 (30%):</strong> 72,000 บาท<br>
+                ชำระเมื่อส่งมอบงานเสร็จสมบูรณ์ 100% และทดสอบผ่านตามมาตรฐาน</li>
+        </ul>
+    </div>
+
+    <h2>ข้อ 5: การส่งมอบงาน (Deliverables)</h2>
+    <p>ผู้รับจ้างจะส่งมอบสิ่งต่อไปนี้:</p>
+    <ul>
+        <li>Source Code ทั้งหมดของระบบ</li>
+        <li>คู่มือการติดตั้งและใช้งานภาษาไทย (User Manual & Installation Guide)</li>
+        <li>Documentation ของโค้ดและสถาปัตยกรรมระบบ</li>
+        <li>ไฟล์ออกแบบ (Design Files) หากมี</li>
+        <li>การอบรมการใช้งานระบบ 1 วัน</li>
+    </ul>
+
+    <h2>ข้อ 6: การรับประกันและบำรุงรักษา (Warranty & Maintenance)</h2>
+    
+    <div class="warranty-box">
+        <p><strong>การรับประกัน:</strong></p>
+        <ul>
+            <li>รับประกันคุณภาพระบบ <strong>3 เดือน</strong> หลังจากส่งมอบงานเสร็จสมบูรณ์</li>
+            <li>แก้ไข Bug และข้อผิดพลาดฟรี ภายในระยะเวลารับประกัน</li>
+            <li>Support ทาง Email และ Chat ในเวลาทำการ (จันทร์-ศุกร์ 9:00-18:00)</li>
+            <li>การปรับปรุงเล็กน้อย (Minor Updates) ตามความเหมาะสม</li>
+        </ul>
+        
+        <p><strong>การบำรุงรักษา (หลังจากหมดประกัน):</strong></p>
+        <ul>
+            <li>สามารถทำสัญญาบำรุงรักษาต่อได้ในอัตรา 10,000 บาท/เดือน</li>
+            <li>หรือคิดค่าบริการตามงานจริง (Ad-hoc) ในอัตรา 5,000 บาท/วัน</li>
+        </ul>
+    </div>
+
+    <h2>ข้อ 7: สิทธิ์ในทรัพย์สินทางปัญญา (Intellectual Property Rights)</h2>
+    <p>7.1 Source Code และงานทั้งหมดที่พัฒนาขึ้นจะเป็นกรรมสิทธิ์ของผู้ว่าจ้าง เมื่อได้รับชำระเงินครบถ้วนแล้ว</p>
+    <p>7.2 ผู้รับจ้างมีสิทธิ์ใช้ผลงานนี้เป็น Portfolio หรือกรณีศึกษา โดยไม่เปิดเผยข้อมูลลับของผู้ว่าจ้าง</p>
+
+    <h2>ข้อ 8: ความรับผิดชอบและข้อจำกัด</h2>
+    <p>8.1 ผู้รับจ้างจะพัฒนาระบบตามขอบเขตงานที่กำหนดในสัญญาฉบับนี้</p>
+    <p>8.2 การเปลี่ยนแปลงหรือเพิ่มเติมขอบเขตงาน จะต้องตกลงเป็นลายลักษณ์อักษร และอาจมีค่าใช้จ่ายเพิ่มเติม</p>
+    <p>8.3 ผู้ว่าจ้างต้องจัดหาข้อมูล เนื้อหา และทรัพยากรที่จำเป็นให้ผู้รับจ้างในการพัฒนาระบบ</p>
+
+    <h2>ข้อ 9: การยกเลิกสัญญา</h2>
+    <p>9.1 หากฝ่ายใดฝ่ายหนึ่งผิดสัญญา อีกฝ่ายหนึ่งมีสิทธิ์บอกเลิกสัญญาได้</p>
+    <p>9.2 หากผู้ว่าจ้างยกเลิกสัญญาโดยไม่มีเหตุอันควร ผู้รับจ้างมีสิทธิ์เรียกค่าชดเชยตามส่วนงานที่ทำแล้ว</p>
+    <p>9.3 การยกเลิกสัญญาต้องแจ้งล่วงหน้า 7 วัน เป็นลายลักษณ์อักษร</p>
+
+    <h2>ข้อ 10: ข้อตกลงทั่วไป</h2>
+    <p>10.1 สัญญาฉบับนี้อยู่ภายใต้กฎหมายไทย</p>
+    <p>10.2 หากเกิดข้อพิพาท คู่สัญญาตกลงให้ไกล่เกลี่ยก่อน หากไม่สำเร็จให้นำคดีขึ้นสู่ศาลที่มีเขตอำนาจ</p>
+    <p>10.3 การแก้ไขเพิ่มเติมสัญญาต้องทำเป็นลายลักษณ์อักษร และลงนามโดยทั้งสองฝ่าย</p>
+
+    <p style="margin-top: 40px;">สัญญาฉบับนี้ทำขึ้นเป็นสองฉบับ มีข้อความถูกต้องตรงกัน คู่สัญญาทั้งสองฝ่ายได้อ่านและเข้าใจข้อความโดยตลอดแล้ว จึงได้ลงลายมือชื่อไว้เป็นสำคัญต่อหน้าพยาน</p>
+
+    <div class="signature-section">
+        <div class="signature-box">
+            <div class="signature-line">
+                ผู้ว่าจ้าง (Client)<br>
+                _________________________________<br>
+                วันที่: _____/_____/_________
+            </div>
+        </div>
+        <div class="signature-box">
+            <div class="signature-line">
+                ผู้รับจ้าง (Developer)<br>
+                _________________________________<br>
+                วันที่: _____/_____/_________
+            </div>
+        </div>
+    </div>
+
+    <div class="signature-section" style="margin-top: 80px;">
+        <div class="signature-box">
+            <div class="signature-line">
+                พยาน (Witness 1)<br>
+                _________________________________<br>
+                วันที่: _____/_____/_________
+            </div>
+        </div>
+        <div class="signature-box">
+            <div class="signature-line">
+                พยาน (Witness 2)<br>
+                _________________________________<br>
+                วันที่: _____/_____/_________
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
